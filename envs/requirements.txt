@@ -1,3 +1,0 @@
-# Add project-specific Python dependencies with validated version pins.
-# This template does not yet require any Python packages.
-# For Conda packages, edit environment.yml instead of duplicating entries here.
