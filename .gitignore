@@ -1,10 +1,60 @@
 # Research data
-/data/*
+/data/raw/
 !/data/README.md
 
 # Analysis outputs
-/results/*
+/data/TWAS_PWAS/**
+/data/xQTLs_Genes/**
+
+# Allow Git to descend into nested directories
+!/data/TWAS_PWAS/**/
+!/data/xQTLs_Genes/**/
+
+# Final TWAS and PWAS associations
+!/data/TWAS_PWAS/**/*.TWAS.csv
+!/data/TWAS_PWAS/**/*.PWAS.csv
+!/data/TWAS_PWAS/**/*covariances.txt
+!/data/TWAS_PWAS/**/*weights.txt
+!/data/TWAS_PWAS/**/*model_summaries.txt
+
+# Cross-cohort Cauchy meta-analysis results for all WAS analyses
+!/data/TWAS_PWAS/BULK_models/*WAS/meta/*WAS_CauchyMeta.*.csv
+
+# Bonferroni-significant lead-variant associations
+!/data/xQTLs_Genes/**/*_BFsig.csv
+!/data/xQTLs_Genes/**/*_BF_summary.csv
+
+# Colocalization and SMR/HEIDI
+!/data/xQTLs_Genes/**/*.coloc.csv
+!/data/xQTLs_Genes/**/*.SMR_HEIDI.results.tsv
+
+# Merged association tables
+!/data/xQTLs_Genes/**/*_BFsig.coloc_smrheidi.csv
+!/data/xQTLs_Genes/**/*_BFsig.coloc_smrheidi.summary.csv
+
+# Documentation
+!/data/TWAS_PWAS/**/README.md
+!/data/xQTLs_Genes/**/README.md
+
+# Execution logs under source directories
+/src/**/logs/
+
+# Allow Git to descend into cohort folders while ignoring other result files.
+/results/**
+!/results/**/
 !/results/README.md
+
+# Final TWAS associations and Bonferroni-significant lead-variant regressions
+!/results/**/TWAS.csv
+!/results/**/*.TWAS.csv
+!/results/**/*_BFsig.csv
+!/results/**/*_BF_summary.csv
+
+# Colocalization, SMR/HEIDI and merged association tables
+!/results/**/*.coloc.csv
+!/results/**/*.SMR_HEIDI.results.tsv
+!/results/**/*_BFsig.coloc_smrheidi.csv
+!/results/**/*_BFsig.coloc_smrheidi.summary.csv
 
 # Execution logs (preserve the empty folder)
 /logs/*
