@@ -2,39 +2,31 @@
 /data/raw/
 !/data/README.md
 
-# Analysis outputs
-/data/TWAS_PWAS/**
-/data/xQTLs_Genes/**
-
-# Allow Git to descend into nested directories
-!/data/TWAS_PWAS/**/
-!/data/xQTLs_Genes/**/
-
 # Final TWAS and PWAS associations
-!/data/TWAS_PWAS/**/*.TWAS.csv
-!/data/TWAS_PWAS/**/*.PWAS.csv
-!/data/TWAS_PWAS/**/*covariances.txt
-!/data/TWAS_PWAS/**/*weights.txt
-!/data/TWAS_PWAS/**/*model_summaries.txt
+!/data/**/*.TWAS.csv
+!/data/**/*.PWAS.csv
+!/data/**/*covariances.txt
+!/data/**/*weights.txt
+!/data/**/*model_summaries.txt
 
 # Cross-cohort Cauchy meta-analysis results for all WAS analyses
-!/data/TWAS_PWAS/BULK_models/*WAS/meta/*WAS_CauchyMeta.*.csv
+!/data/**/*WAS/meta/*WAS_CauchyMeta.*.csv
 
 # Bonferroni-significant lead-variant associations
-!/data/xQTLs_Genes/**/*_BFsig.csv
-!/data/xQTLs_Genes/**/*_BF_summary.csv
+!/data/**/*_BFsig.csv
+!/data/**/*_BF_summary.csv
 
 # Colocalization and SMR/HEIDI
-!/data/xQTLs_Genes/**/*.coloc.csv
-!/data/xQTLs_Genes/**/*.SMR_HEIDI.results.tsv
+!/data/**/*.coloc.csv
+!/data/**/*.SMR_HEIDI.results.tsv
 
 # Merged association tables
-!/data/xQTLs_Genes/**/*_BFsig.coloc_smrheidi.csv
-!/data/xQTLs_Genes/**/*_BFsig.coloc_smrheidi.summary.csv
+!/data/**/*_BFsig.coloc_smrheidi.csv
+!/data/**/*_BFsig.coloc_smrheidi.summary.csv
 
 # Documentation
-!/data/TWAS_PWAS/**/README.md
-!/data/xQTLs_Genes/**/README.md
+!/data/**/README.md
+!/data/**/README.md
 
 # Execution logs under source directories
 /src/**/logs/
@@ -82,6 +74,8 @@
 *.bed
 *.bim
 *.fam
+*.gtf
+*.parquet
 
 # Python
 __pycache__/
